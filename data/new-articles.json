@@ -1,5 +1,37 @@
 [
  {
+  "file": "vertice140f",
+  "name": "ショアラインシャイナーZ バーティスR 140F",
+  "copy": "ダイワのフローティングミノー｜特徴・使い方・シリーズ比較",
+  "img": "vertice140f.jpg",
+  "date": "2026-12-01",
+  "genre": "ルアー"
+ },
+ {
+  "file": "vertice140fli",
+  "name": "ショアラインシャイナーZ バーティスR 140F-LI",
+  "copy": "ダイワのフローティングミノー｜特徴・使い方・シリーズ比較",
+  "img": "vertice140fli.jpg",
+  "date": "2026-12-01",
+  "genre": "ルアー"
+ },
+ {
+  "file": "chovysf125",
+  "name": "チョビーSF125",
+  "copy": "マリアのシャローランナー｜特徴・使い方・シリーズ比較",
+  "img": "chovysf125.png",
+  "date": "2026-11-30",
+  "genre": "ルアー"
+ },
+ {
+  "file": "vertice140fssr",
+  "name": "ショアラインシャイナーZ バーティスR 140F-SSR",
+  "copy": "ダイワのスーパーシャローランナー｜特徴・使い方・シリーズ比較",
+  "img": "vertice140fssr.jpg",
+  "date": "2026-11-30",
+  "genre": "ルアー"
+ },
+ {
   "file": "cdje95",
   "name": "カウントダウン ジョインテッドエリート95",
   "copy": "ラパラのジョイントミノー｜特徴・使い方・似ているルアー比較",
@@ -36,38 +68,6 @@
   "name": "ハードコア LG シンキングペンシル50",
   "copy": "DUELのライトゲーム用シンペン｜特徴・使い方・似ているルアー比較",
   "img": "hardcorelgsinkingpencil50.jpg",
-  "date": "2026-11-28",
-  "genre": "ルアー"
- },
- {
-  "file": "stillpencil50",
-  "name": "ロックライバー スティルペンシル50",
-  "copy": "メジャークラフトのライトゲーム用ペンシル｜特徴・使い方・似ているルアー比較",
-  "img": "stillpencil50.png",
-  "date": "2026-11-28",
-  "genre": "ルアー"
- },
- {
-  "file": "aorieqmagnetss",
-  "name": "アオリーQ マグネット SS",
-  "copy": "YO-ZURIの重心移動エギ｜特徴・使い方・似ているルアー比較",
-  "img": "aorieqmagnetss.jpg",
-  "date": "2026-11-28",
-  "genre": "ルアー"
- },
- {
-  "file": "clinchlongappealjetboost",
-  "name": "セフィア クリンチ ロングアピール ジェットブースト",
-  "copy": "シマノの重心移動エギ｜特徴・使い方・シリーズ比較",
-  "img": "clinchlongappealjetboost.jpg",
-  "date": "2026-11-28",
-  "genre": "ルアー"
- },
- {
-  "file": "egistabtb",
-  "name": "エギスタBTB",
-  "copy": "釣研の重心移動エギ｜特徴・使い方・似ているルアー比較",
-  "img": "egistabtb.jpg",
   "date": "2026-11-28",
   "genre": "ルアー"
  },
